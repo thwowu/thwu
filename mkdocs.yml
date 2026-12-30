@@ -1,0 +1,18 @@
+site_name: T.h. Wu
+site_description: Senior Analytics Engineer at Wolt in Berlin. Data models, pipelines and AI-ready data.
+site_url: https://thwowu.github.io/thwu/
+
+nav:
+  - Home: index.md
+  - Experience: nav/about.md
+  - Writing: nav/hobbies.md
+  - Contact: nav/contact.md
+
+theme:
+  custom_dir: theme
+
+markdown_extensions:
+  - attr_list
+  - footnotes
+  - md_in_html
+  - pymdownx.magiclink

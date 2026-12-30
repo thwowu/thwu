@@ -1,0 +1,102 @@
+*{margin:0;box-sizing:border-box} body{background:#ece7df;color:#1c1917;font:16px/1.65 Inter,system-ui,sans-serif;padding:0 6vw}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.05}
+nav.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding:1.6rem 0;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase} nav.top a{color:inherit;text-decoration:none} nav.top span a{margin-left:1.6rem} nav.top .home{font-weight:600} nav.top [aria-current]{color:#b4390a}
+header{padding:6vh 0 7vh} h1{font-size:clamp(3rem,9vw,8.5rem);letter-spacing:-.03em} h1 em{color:#b4390a}
+header p{max-width:34rem;margin-top:2rem;font-size:1.1rem}
+h2{font-size:2rem;border-top:1px solid #1c1917;padding-top:1rem;margin-bottom:3rem}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:6vw} .track::-webkit-scrollbar{display:none}
+.ex{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:1.5fr 1fr;gap:4vw;align-items:end;padding:0 0 3rem}
+figure svg{max-height:52vh}
+.ctl{display:flex;gap:1rem;align-items:center;margin-bottom:8rem} .ctl button{width:3rem;height:3rem;border-radius:50%;border:1px solid #1c1917;background:none;font-size:1.2rem;cursor:pointer;color:inherit} .ctl button:hover{background:#1c1917;color:#faf8f4} .ctl button:disabled{opacity:.25;cursor:default;background:none;color:inherit} .ctl output{font-family:Fraunces,serif;margin-left:auto}
+figure{background:#faf8f4;padding:2.4rem;border:12px solid #1c1917;box-shadow:0 30px 40px -18px rgba(0,0,0,.35)} svg{display:block;width:100%}
+.label{background:#faf8f4;padding:1.5rem;max-width:24rem;font-size:.9rem} .no{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#b4390a}
+h3{font-size:1.7rem;margin:.4rem 0 .3rem} .meta{font-style:italic;font-family:Fraunces,serif;margin-bottom:.8rem;opacity:.7}
+
+footer{padding:2rem 0 4rem;font-family:Fraunces,serif;font-size:1.4rem} footer a{color:#b4390a}
+@media(max-width:760px){.ex{grid-template-columns:1fr;align-content:start} figure{padding:1rem} li{grid-template-columns:1fr}}
+
+/* text pages */
+a{color:#b4390a} main>h1{font-size:clamp(2.6rem,6vw,4.5rem);padding:5vh 0 2rem}
+main>p,main>ul,main>h2,main>h3,main>.job,main>details{max-width:46rem}
+main p,main ul{margin-bottom:1rem} main ul{padding-left:1.2rem} li{margin-bottom:.5rem}
+main>h2{margin:4rem 0 1.6rem;max-width:none} main>h3{font-size:1.5rem;margin:2.4rem 0 .8rem}
+.job{border-top:1px solid #1c191733;padding:1.6rem 0} .job h3{margin-top:0} .when{font-family:Fraunces,serif;font-style:italic;opacity:.7}
+summary{cursor:pointer;color:#b4390a;margin-bottom:.8rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem} .tags span{border:1px solid #1c191755;padding:.15rem .7rem;font-size:.8rem}
+section>p:last-child{margin:-5rem 0 6rem}
+figure img{display:block;width:100%;max-height:52vh}
+.hero h1 em{color:#b4390a}
+
+/* home: the carousel is the signature, so it starts on the first screen */
+.hero{padding:2vh 0 3rem} .hero h1{font-size:clamp(2.4rem,5vw,4.2rem)} .hero p{margin-top:1rem}
+.hero{padding:0 0 1.6rem} .hero h1{font-size:clamp(2.2rem,4vw,3.4rem)}
+.track figure{padding:1.2rem} .track figure img{height:36vh;max-height:none;min-height:11rem}
+.track .ex{padding-bottom:1.6rem;align-items:center} .ctl{margin-bottom:2rem}
+section>p:last-child{margin:-.5rem 0 3rem}
+
+/* research notes and weekly picks: long reading */
+.read main>*{max-width:42rem} .read main>h1{font-size:clamp(2rem,4.5vw,3.2rem);padding:4vh 0 1rem}
+.read main>h2{font-size:1.6rem;max-width:42rem} .read main{overflow-wrap:anywhere}
+.read main blockquote{border-left:2px solid #b4390a;padding-left:1rem;margin:0 0 1rem;opacity:.85}
+.read main ol{padding-left:1.4rem;margin-bottom:1rem} .read main hr{border:0;border-top:1px solid #1c191733;margin:2rem 0}
+.read main pre{white-space:pre-wrap;font-size:.8rem;margin-bottom:1rem}
+.note{font-size:.85rem;border:1px solid #1c191744;padding:.7rem 1rem;margin-bottom:2rem}
+main time{font-size:.75rem;opacity:.55;white-space:nowrap}
+nav.sub{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;padding:.7rem 0;font-size:.85rem;border-block:1px solid #1c191733} nav.sub a{color:inherit;text-decoration:none} nav.sub [aria-current]{color:#b4390a;font-weight:600}
+.read main>h2{margin:3.2rem 0 .8rem;line-height:1.2} .read main>h3{font-size:1.3rem;margin:2rem 0 .6rem}
+.read h1+.when,.read h2+.when{margin:-.4rem 0 1rem;font-size:.85rem} .read main>h1{padding-bottom:.8rem}
+.read [id^=reference]~p{font-size:.85rem;opacity:.75}
+.read ul.toc{columns:2 16rem;font-size:.9rem;list-style:none;padding:0} .toc li{break-inside:avoid;margin-bottom:.25rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem;margin:1.5rem 0}
+.cards a{display:flex;flex-direction:column;gap:.5rem;background:#faf8f4;border:6px solid #1c1917;padding:1.2rem;color:inherit;text-decoration:none}
+.cards a:hover{border-color:#b4390a} .cards b{font:300 1.4rem/1.15 Fraunces,Georgia,serif} .cards span{font-size:.75rem;opacity:.65}
+.read main>.cards{max-width:none}
+.read main>.shelf{max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem;margin:1.2rem 0}
+.shelf>*{display:flex;flex-direction:column;gap:.45rem;background:#faf8f4;border-left:10px solid #1c1917;padding:1.2rem;color:inherit;text-decoration:none}
+.shelf>a:hover{border-left-color:#b4390a} .shelf b{font:300 1.35rem/1.15 Fraunces,Georgia,serif} .shelf i{font-size:.8rem;opacity:.65} .shelf span{font-size:.9rem}
+
+/* centre the page, and centre the reading column on text pages (grid pages use the full width) */
+body{width:100%;max-width:80rem;margin-inline:auto}
+.read main:not(:has(>.cards,>.shelf))>*{margin-left:auto;margin-right:auto}
+.read:not(:has(main>.cards,main>.shelf)) footer{max-width:42rem;margin-inline:auto}
+.read main:has(>.cards,>.shelf)>h2{max-width:none}
+.read main>.shelf{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.track .label{max-width:28rem} .track .label p:not(.meta){margin-bottom:.7rem}
+.read main>.back{margin-top:1.6rem;margin-bottom:0;font-size:.85rem} .read main>.back a{text-decoration:none}
+/* hero: headline and introduction side by side, stacked on narrow screens */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(24rem,100%),1fr));gap:1rem 4vw;align-items:end;padding:3vh 0 2.4rem}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.05} .hero p{margin:0 0 .35rem;max-width:34rem}
+@media(max-width:760px){.track figure img{height:auto;min-height:0;max-height:22vh} .track .ex{grid-template-rows:auto auto;align-content:start} .track figure{align-self:start}}
+.track .ex{align-items:start}
+/* Experience: centred column with a diagram per job */
+main:has(>.job)>*{max-width:46rem;margin-left:auto;margin-right:auto}
+img.art{display:block;width:100%;height:auto;margin:.6rem 0 1rem;border:6px solid #1c1917}
+main:has(>.cards):not(:has(>h2))>*{max-width:46rem;margin-left:auto;margin-right:auto}
+body:not(.read) main>.cards{max-width:46rem}
+.optout{font-size:.72rem;opacity:.5;margin:3rem auto;max-width:42rem}
+
+/* hobbies hub */
+main:has(>.cards.notes)>*{max-width:52rem;margin-left:auto;margin-right:auto}
+body:not(.read) main>.cards.notes{max-width:52rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin:0 auto}
+main:has(>.cards.notes)>h2{font-size:1.5rem;margin:2.6rem auto 1.2rem;max-width:52rem}
+.cards.notes a{min-height:12rem;justify-content:space-between}
+.cards.notes b{font-size:1.35rem} .cards.notes span{font-size:.85rem}
+main>ul.notebook{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:0 2.5rem;list-style:none;padding:0;max-width:52rem}
+.notebook li{display:block;padding:.65rem 0;border-top:1px solid #1c191722}
+.notebook a{color:inherit;text-decoration:none} .notebook a:hover{color:#b4390a}
+
+.read .footnote{font-size:.85rem;opacity:.8;margin-top:2rem} .read .footnote p{margin:0 0 .4rem} .footnote-ref{text-decoration:none}
+
+.job .co{font-size:.9rem;font-style:italic;opacity:.75;margin:.2rem 0 .8rem}
+
+/* homepage: calls to action, project titles, small screens */
+.btn{display:inline-block;margin:.6rem .8rem 0 0;padding:.55rem 1.1rem;border:2px solid #1c1917;background:#1c1917;color:#faf8f4;text-decoration:none;font-size:.9rem}
+.btn.ghost{background:transparent;color:#1c1917} .btn:hover{border-color:#b4390a}
+main h2.work{font:600 .75rem/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;border:0;margin:0 0 .8rem;padding:0}
+.ctl{flex-wrap:wrap} #index{display:flex;flex-wrap:wrap;gap:.3rem 1rem} .ctl #index button{all:unset;cursor:pointer;font-size:.85rem;opacity:.65;border-bottom:2px solid transparent}
+.ctl #index button[aria-pressed=true]{opacity:1;border-color:#b4390a} .ctl #index button:focus-visible{outline:2px solid #b4390a}
+@media(max-width:760px){nav.top{letter-spacing:.1em} nav.top span{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem} nav.top span a{margin-left:0}}
+
+/* nav links: taller tap area */
+nav.top{padding:1rem 0} nav.top a{display:inline-block;padding:.6rem 0}
+@media(max-width:760px){nav.top span{row-gap:0}}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="tdm-reservation" content="1">
+<meta name="robots" content="noai, noimageai{% if 'research/' in page.url or 'hobbies/' in page.url %}, noindex, noarchive{% endif %}">
+{% set home = page.title == 'Home' %}
+{% set title = config.site_name ~ ' · Senior Analytics Engineer, Berlin' if home else page.title ~ ' · ' ~ config.site_name %}
+<title>{{ title }}</title>
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ config.site_description }}">
+<meta property="og:url" content="{{ page.canonical_url }}">
+<meta property="og:type" content="website">
+<meta name="description" content="{{ config.site_description }}">
+<link rel="icon" href="{{ 'assets/favicon.ico' | url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="{{ 'assets/site.css' | url }}">
+</head>
+<body{% if 'research/' in page.url %} class="read"{% endif %}>
+<nav class="top"><a class="home" href="{{ '.' | url }}">{{ config.site_name }}</a><span>
+{% for title, path in [('Home', '.'), ('Experience', 'nav/about/'), ('Writing', 'nav/hobbies/'), ('Contact', 'nav/contact/')] %}<a href="{{ path | url }}">{{ title }}</a>{% endfor %}</span></nav>
+{% set article = 'research/' in page.url %}
+<main>{% if article %}<p class="back"><a href="{{ 'nav/hobbies/' | url }}">← Writing</a></p>{% endif %}{{ page.content }}{% if article %}<p class="back"><a href="{{ 'nav/hobbies/' | url }}">← Writing</a></p>{% endif %}</main>
+<script>if (document.body.className === "read") for (const a of document.querySelectorAll("nav.top span a")) if (a.textContent === "Writing") a.setAttribute("aria-current", "page");</script>
+<script>for (const a of document.querySelectorAll("nav.top span a")) if (a.pathname === location.pathname) a.setAttribute("aria-current", "page");</script>
+<script src="{{ 'assets/carousel.js' | url }}"></script>
+</body>
+</html>
