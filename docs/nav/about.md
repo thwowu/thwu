@@ -94,19 +94,19 @@ Partnered with Ads, Merchant, Retail, Brand/CPG, Support, Trust & Safety, and pa
 
 **Data**
 
-<p class="tags"><span>Snowflake</span><span>SQL</span><span>Spark SQL</span><span>Redshift</span><span>PostgreSQL</span><span>dbt</span><span>Fivetran</span><span>Data modelling</span><span>Semantic layer</span></p>
+<p class="tags"><span>Snowflake</span><span>Databricks</span><span>SQL</span><span>Spark SQL</span><span>Redshift</span><span>PostgreSQL</span><span>dbt</span><span>Fivetran</span><span>Data modelling</span><span>Semantic layer</span><span>ETL / ELT</span><span>Self-service analytics</span></p>
 
 **Quality and governance**
 
-<p class="tags"><span>Data quality monitoring</span><span>Automated testing</span><span>Data lineage</span><span>Data governance</span></p>
+<p class="tags"><span>Data quality monitoring</span><span>Automated testing</span><span>Data lineage</span><span>Data governance</span><span>Data observability</span><span>Data anonymisation</span></p>
 
 **AI**
 
-<p class="tags"><span>AI agents</span><span>LLM evaluations</span><span>GenAI classification</span></p>
+<p class="tags"><span>AI agents</span><span>LLM evaluations</span><span>GenAI classification</span><span>AI workflow automation</span><span>Claude Code</span><span>Codex</span><span>Cursor</span><span>MCP</span><span>Claude Cowork</span><span>Glean</span></p>
 
 **Python**
 
-<p class="tags"><span>Pandas</span><span>Scikit-Learn</span><span>Jupyter</span><span>pytest</span><span>Streamlit</span></p>
+<p class="tags"><span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>Jupyter</span><span>pytest</span><span>Streamlit</span></p>
 
 **Orchestration**
 
@@ -114,8 +114,23 @@ Partnered with Ads, Merchant, Retail, Brand/CPG, Support, Trust & Safety, and pa
 
 **Cloud & infra**
 
-<p class="tags"><span>AWS (S3, Lambda, SageMaker)</span><span>Terraform</span><span>CI/CD (GitHub Actions, Jenkins)</span></p>
+<p class="tags"><span>AWS (S3, Lambda, SageMaker)</span><span>Terraform</span><span>Git</span><span>CI/CD (GitHub Actions, Jenkins)</span></p>
 
 **BI**
 
 <p class="tags"><span>Looker / LookML</span><span>Tableau</span><span>Metabase</span><span>Superset</span></p>
+
+## Education
+
+**CentraleSupélec and ESSEC Business School**<br>
+Master's degree, Data Sciences and Business Analytics · 2016 – 2018
+
+Machine learning, optimisation, natural language processing, big data platforms, econometrics and predictive forecasting.
+
+## Languages
+
+- **Chinese:** native or bilingual
+- **Taiwanese:** native or bilingual
+- **English:** full professional proficiency
+- **French:** intermediate proficiency
+- **German:** elementary proficiency
