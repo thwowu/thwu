@@ -90,6 +90,22 @@ Partnered with Ads, Merchant, Retail, Brand/CPG, Support, Trust & Safety, and pa
 
 </div>
 
+<div class="job" markdown>
+
+### Engie Digital
+
+<p class="when">Intern · 07/2017 – 12/2017</p>
+
+<p class="co">Digital unit of the French energy group Engie.</p>
+
+- Worked in the Value Office, an internal venture capital team, helping business units build business cases for digital energy products.
+- Built a valuation model to decide which products to fund under a fixed budget, for cases where return on investment alone misses the uncertainty.
+- Combined real options with multi-criteria scoring, turning subjective and intangible factors into comparable measures.
+- Used two optimisation algorithms to recommend a portfolio based on the budget and the decision-makers' priorities.
+- Cross-validated the model on real renewable energy and digital transformation cases, and wrote it up as my master's thesis.
+
+</div>
+
 ## Skills
 
 **Data**
@@ -122,10 +138,25 @@ Partnered with Ads, Merchant, Retail, Brand/CPG, Support, Trust & Safety, and pa
 
 ## Education
 
-**CentraleSupélec and ESSEC Business School**<br>
-Master's degree, Data Sciences and Business Analytics · 2016 – 2018
+### CentraleSupélec and ESSEC Business School
 
-Machine learning, optimisation, natural language processing, big data platforms, econometrics and predictive forecasting.
+<p class="when">Joint Master's degree, Data Sciences and Business Analytics · 2016 – 2018</p>
+
+<p class="co">Two years split between engineering and business: how to build models, and how to decide what they are worth to a company.</p>
+
+**CentraleSupélec, engineering**
+
+- Machine learning and advanced machine learning, optimisation and natural language processing.
+- Big data platforms (NoSQL), massive data processing and geometric methods in data analysis.
+
+**ESSEC Business School, business analytics**
+
+- Econometrics, financial econometrics and predictive forecasting.
+- Big data and strategic business analytics, marketing and supply chain analytics, and SAS for predictive analytics.
+
+**Thesis:** *Project portfolio valuation: a multi-criteria investment decision-making model for energy digital products* (2017)
+
+The question behind it: how do you invest in digital innovation in energy, a capital-intensive and slow-moving sector, when technology, markets and policy are all uncertain?
 
 ## Languages
 
@@ -133,4 +164,4 @@ Machine learning, optimisation, natural language processing, big data platforms,
 - **Taiwanese:** native or bilingual
 - **English:** full professional proficiency
 - **French:** intermediate proficiency
-- **German:** elementary proficiency
+- **German:** intermediate proficiency
